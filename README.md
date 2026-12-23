@@ -429,6 +429,10 @@ bison mcp
 
 157 tools registered across 20 groups: users, campaigns, campaigns-v1.1, leads, replies, accounts, email-blacklist, domain-blacklist, tags, tracking-domains, webhooks, webhook-events, campaign-events, custom-variables, ignore-phrases, reply-templates, scheduled-emails, warmup, workspaces, workspaces-v1.1.
 
+### Hosted, for cloud agents
+
+To use EmailBison from Claude on the web or a phone, or from an agent that can't start a program on your computer, host your own copy of the server in [hosted/](hosted/README.md). It has a sign-in, starts with reading only, and covers all 185 endpoints in EmailBison's reference.
+
 ---
 
 ## Agent Skills

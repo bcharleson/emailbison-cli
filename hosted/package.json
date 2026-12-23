@@ -1,0 +1,13 @@
+{
+  "name": "emailbison-hosted-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Hosted (remote) MCP server for EmailBison, with sign-in. No dependencies.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test test/*.mjs"
+  }
+}
